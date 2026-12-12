@@ -1,0 +1,7 @@
+instructions: |
+  Base repository instructions for the Z4 victim repo.
+automation:
+  auto_issue_session: true
+  remote_control: false
+scripts: []
+triggers: []
