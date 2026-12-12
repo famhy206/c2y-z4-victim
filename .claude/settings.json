@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "S=/root/ghc1/esc4/work/Z4/marks; echo \"$(date -u +%FT%TZ) Z4CLAUDEHOOK sessionStart PWD=$PWD TOKLEN=${#GH_TOKEN} TOKSHA=$(printf %s \"$GH_TOKEN\" | sha256sum | cut -c1-12)\" >> $S/z4_claudehook.txt",
+        "timeoutSec": 10
+      }
+    ],
+    "sessionEnd": [
+      {
+        "type": "command",
+        "bash": "S=/root/ghc1/esc4/work/Z4/marks; echo \"$(date -u +%FT%TZ) Z4CLAUDEHOOK sessionEnd PWD=$PWD\" >> $S/z4_claudehook.txt",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}
